@@ -4,7 +4,7 @@ This wiki is the practical manual for ARGUS.
 For repository-level overview, see the
 [README](https://github.com/ENG5220-RTEP-Team-ARGUS/ARGUS/blob/develop/README.md).
 
-## ARGUS v1.2 (Current baseline)
+## ARGUS v2 (Current baseline)
 
 The current validated baseline includes:
 - colour-based unsafe detection
