@@ -57,5 +57,31 @@ frames → onClearFreezeCallback() → motion resumed.
 
 ---
 
+## ARGUS v1.2 Additions
+
+The project now has a validated Raspberry Pi hardware baseline with:
+- colour-based unsafe detection
+- guardian/interlock safety path
+- retract-safe then freeze on unsafe
+- single operator control (`space` key or physical button)
+
+### Manual Pages
+- [Setup and Build (Pi)](Setup-and-Build-Pi)
+- [Hardware Wiring and Power](Hardware-Wiring-and-Power)
+- [Run Modes and Controls](Run-Modes-and-Controls)
+- [Latency and Validation](Latency-and-Validation)
+- [Troubleshooting](Troubleshooting)
+
+### Quick Start
+```bash
+sudo apt update
+sudo apt install -y build-essential cmake pkg-config libopencv-dev libopencv-contrib-dev libcamera-tools libcamera-dev libturbojpeg0-dev
+cmake -S . -B build
+cmake --build build -j$(nproc)
+./scripts/live_test.sh
+```
+
+---
+
 *Generated for ENG5220 Real-Time Embedded Programming - 
 University of Glasgow, April 2026.*
